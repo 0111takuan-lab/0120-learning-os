@@ -1,9 +1,0 @@
-□ Liteの学習モードとコピーを確認
-□ LiteのJSON書き出しを確認
-□ ProでLiteのJSON取り込みを確認
-□ Proの「記録を保存」で新規記録が追加される
-□ Proの旧記録が消えていない
-□ Proのバックアップと復元を確認
-□ iPhone SafariとPCで確認
-□ Pro版をGitHub Pagesで公開していない
-□ note販売条件・保護者同意・サポート範囲を確認
